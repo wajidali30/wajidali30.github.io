@@ -1,2 +1,3 @@
-This repository is for my personal webpage. 
-@2025. All rights reserved. Thank you for visiting. 
+This repository hosts my personal academic website.
+
+© 2026 Wajid Ali.

@@ -2,8 +2,6 @@
 
 ## 🏆 Awards
 
-- **PDRA in Computation for Conservation** – University of Liverpool, UK (2025)
-- **PDRA in Applied Mathematics** – University of Liverpool, UK (2024)
 - **Marie–Curie PhD Fellowship in Applied Mathematics** – University of Liverpool, UK (2021)
 - **Master 2 Scholarship** – Archimedes Institute, Aix-Marseille University, France (2020–2021)
 - **International Mathematics Masters Scholarship** – ICTP Trieste, Italy & COMSATS University, Lahore Campus (2019–2020)

@@ -24,9 +24,9 @@ This page summarizes additional professional activities, skills, and contributio
 
 ## 💻 Code Repositories
 
-- [Gillespie Algorithm](https://github.com/wajidali30)  
-- [Bayesian Data Analysis – An Example](https://github.com/wajidali30)  
-- [Occupancy Models](https://github.com/wajidali30)  
+- [Gillespie Algorithm](https://github.com/wajidali30/gillespie-algorithm)  
+- [Bayesian Data Analysis](https://github.com/wajidali30/bayesian-data-analysis)  
+- [Occupancy Modelling](https://github.com/wajidali30/occupancy-modelling) 
 
 ---
 

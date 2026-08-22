@@ -1,6 +1,6 @@
 # Wajid Ali
 
-I am **Dr Wajid Ali**, a Postdoctoral Research Associate in the Department of Evolution, Ecology and Behaviour at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali).
+I am **Dr Wajid Ali**, a Postdoctoral Research Associate in the **Department of Infection Biology and Microbiomes** at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali).
 
 I am a mathematical and computational modeller working at the interface of **mathematics, biology, epidemiology, ecology, evolution, and data science**. My research combines mechanistic modelling, stochastic simulation, statistical inference, and data analysis to understand biological and social systems.
 
