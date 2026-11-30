@@ -1,66 +1,28 @@
 ---
 layout: academic
-title: Miscellaneous Information
+title: Academic Activities
 permalink: /misc.html
 ---
 
-# 📌 Miscellaneous Information
+# Academic Activities
 
-This page summarizes additional professional activities, skills, and contributions that complement my research and academic work.
+This page summarises additional professional activities, skills, and contributions that complement my research and academic work.
 
----
+## Leadership and Academic Service
 
-## 💡 Side Projects
-
-- Estimating species occupancy probabilities using environmental DNA data.
-- Genomic data analysis in Python—Coursera project.
-- Bayesian testing for Swedish Fish Incorporated.
-- Forecasting bike-share demand using time series models in Python—Coursera project.
-- Disaster-induced mortality forecasting using the Prophet model.
-
+- Founder and Executive Director, The Maths Volunteers Foundation (2020–Present).
+- Project management for the collaborative review *Public Goods Games in Disease Evolution and Spread*, MSCA-EvoGamesPlus consortium (2023–2024).
+- Early Stage Researcher representative, MSCA-EvoGamesPlus consortium (2023–2024).
+- Postgraduate research student representative, Staff–Student Liaison Committee, University of Liverpool (2022–2023).
+- Lead organiser, Maths Volunteers in-person training, Peshawar, Pakistan (2024).
+- Co-organiser, Workshop Series on Qualitative Theory of Dynamical Systems, University of Peshawar (2017 and 2018).
 
 ---
 
-## 📚 Blog Posts
-
-- [From Casinos to Genes: The Gambler’s Ruin and Evolutionary Theory](https://www.mathsvolunteers.com/blogs)  
-- [How to Win a Fully Funded Scholarship](https://www.mathsvolunteers.com/blogs)
-
----
-
-## 💻 Code Repositories
-
-- [Gillespie Algorithm](https://github.com/wajidali30/gillespie-algorithm)  
-- [Bayesian Data Analysis](https://github.com/wajidali30/bayesian-data-analysis)  
-- [Occupancy Modelling](https://github.com/wajidali30/occupancy-modelling) 
-
----
-
-## 🧠 Skills
-
-### 🗣️ Languages
-- Strong reading, writing and speaking competencies in English, Urdu and Pashto
-
-### 💻 Programming & Tools
-- **Languages:** MATLAB, Python, R, LaTeX
-- **Typesetting & Documentation:** LaTeX (academic publishing, presentations)
-- **Analytics:** Simulations, data analysis, machine learning, time series modelling
-
-### 📊 Scientific & Quantitative
-- Mathematical modelling (deterministic & stochastic)
-- Eco-evolutionary and epidemiological modelling
-- Computational simulations and data-driven model development
-- Bayesian inference, statistical modelling and parameter estimation
-- Spatial population modelling, network and graph-based modelling
-- Mechanistic modelling and scientific computing
-- Scientific writing, interdisciplinary collaboration and project coordination
-
----
-
-## 👨‍🏫 Research Supervisions
+## Research Supervision
 
 ### 2024–2025
-- **Forecasting bike-share demand using time series models in Python** (Faaiz, Narmeen, Urooj)
+- **Forecasting bike-share demand using time-series models in Python** (Faaiz, Narmeen, Urooj)
 - **Evolutionary graph theory revisited** (Dildar Shah)
 
 ### 2022–2023
@@ -70,15 +32,6 @@ This page summarizes additional professional activities, skills, and contributio
 - **Review of classical, individual-based, and pair-based models of infectious diseases** (Muhammad Salman)
 
 ---
-
-## Leadership and Academic Service
-
-- Founding and Executive Director, The Maths Volunteers Foundation (2020–Present).
-- Project management for the collaborative review *Public Goods Games in Disease Evolution and Spread*, MSCA-EvoGamesPlus consortium (2023–2024).
-- Early Stage Researcher representative, MSCA-EvoGamesPlus consortium (2023–2024).
-- Postgraduate research student representative, Staff–Student Liaison Committee, University of Liverpool (2022–2023).
-- Lead organiser, Maths Volunteers in-person training, Peshawar, Pakistan (2024).
-- Co-organiser, Workshop Series on Qualitative Theory of Dynamical Systems, University of Peshawar (2017 and 2018).
 
 ## Outreach
 
@@ -92,7 +45,53 @@ Selected activities through The Maths Volunteers Foundation include:
 
 ---
 
-## 🧾 Professional Trainings
+## Research Software & Code
+
+- [Gillespie Algorithm](https://github.com/wajidali30/gillespie-algorithm)  
+- [Bayesian Data Analysis](https://github.com/wajidali30/bayesian-data-analysis)  
+- [Occupancy Modelling](https://github.com/wajidali30/occupancy-modelling)
+
+---
+
+## Skills
+
+### Languages
+- Strong reading, writing and speaking competencies in English, Urdu and Pashto
+
+### Programming & Tools
+- **Languages:** MATLAB, Python, R, LaTeX
+- **Typesetting & Documentation:** LaTeX (academic publishing, presentations)
+- **Analytics:** Simulations, data analysis, machine learning, time-series modelling
+
+### Scientific & Quantitative
+- Mathematical modelling (deterministic & stochastic)
+- Eco-evolutionary and epidemiological modelling
+- Computational simulations and data-driven model development
+- Bayesian inference, statistical modelling and parameter estimation
+- Spatial population modelling, network and graph-based modelling
+- Mechanistic modelling and scientific computing
+- Scientific writing, interdisciplinary collaboration and project coordination
+
+---
+
+## Side Projects
+
+- Estimating species occupancy probabilities using environmental DNA data.
+- Genomic data analysis in Python—Coursera project.
+- Bayesian testing for Swedish Fish Incorporated.
+- Forecasting bike-share demand using time-series models in Python—Coursera project.
+- Disaster-induced mortality forecasting using the Prophet model.
+
+---
+
+## Blog Posts
+
+- [From Casinos to Genes: The Gambler’s Ruin and Evolutionary Theory](https://www.mathsvolunteers.com/blogs)  
+- [How to Win a Fully Funded Scholarship](https://www.mathsvolunteers.com/blogs)
+
+---
+
+## Professional Development
 
 -  **Foundations of Learning and Teaching in Higher Education.** University of Liverpool, UK (2025).
 -  **Diversity & Equality Training** – University of Liverpool (2023)
@@ -101,9 +100,3 @@ Selected activities through The Maths Volunteers Foundation include:
 - **Managing Safety** – University of Liverpool (2021)
 - **Keeping Healthy, Safe and Well** – University of Liverpool (2021)
 - **GDPR & Information Security Essentials** – University of Liverpool (2021)
-
----
-
-If you have any questions about these contributions or want to collaborate on a project, feel free to [contact me](index.html#contact).
-
-[⬅️ Back to Home](index.html)

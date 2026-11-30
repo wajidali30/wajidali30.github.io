@@ -4,66 +4,53 @@ title: Home
 permalink: /
 ---
 
+# About
 
-I am **Dr Wajid Ali**, a Postdoctoral Research Associate in the **Department of Infection Biology and Microbiomes** at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali).
+I am a **Postdoctoral Research Associate** in the Department of Infection Biology & Microbiomes at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali), with a PhD in Applied Mathematics.
 
-I am a mathematical and computational modeller working at the interface of **mathematics, biology, epidemiology, ecology, evolution, and data science**. My research combines mechanistic modelling, stochastic simulation, statistical inference, and data analysis to understand biological and social systems.
+My research focuses on mathematical and computational modelling of biological and population systems, spanning infectious disease dynamics, parasite transmission and anthelmintic resistance, ecology, evolution and social interactions. I develop mechanistic models, stochastic simulations and Bayesian inference frameworks to connect mathematical theory with empirical data and inform decisions in animal health, ecology, conservation and public health.
 
-I am also the **Founder & Executive Director** of [The Maths Volunteers Foundation](https://www.mathsvolunteers.com/), a volunteer-led initiative supporting access to mathematics education.
-
----
-
-## Research
-
-My research interests include:
-
-- Mathematical epidemiology and infectious-disease dynamics
-- Evolutionary and eco-evolutionary dynamics
-- Stochastic processes and simulation
-- Differential equations and dynamical systems
-- Evolutionary game theory and network-structured populations
-- Ecological and population modelling
-- Bayesian inference and statistical modelling
-- Computational and data-driven modelling
-
-I am particularly interested in connecting **mathematical models with empirical data**, and in understanding how stochasticity, population structure, behaviour, and environmental processes influence biological systems.
+[ORCID](https://orcid.org/0000-0001-5533-1315) ·
+[University Profile](https://www.liverpool.ac.uk/people/wajid-ali) ·
+[GitHub](https://github.com/wajidali30) ·
+[LinkedIn](https://www.linkedin.com/in/wajidk1/) ·
+[Email](mailto:wajidaliuop22@gmail.com)
 
 ---
 
-## Selected Research Outputs
+## Current Research
 
-### Journal Articles
+- **Sustainable Control of Parasites in Ewes (SCOPE)** (2026–Present) — Mathematical modelling of gastrointestinal nematode population dynamics, treatment strategies and anthelmintic drug resistance, integrating mechanistic models with empirical field and laboratory data.
+- **Spatial population dynamics and conservation** (May 2025–Present) — Bayesian inference for fitting spatial population models to conservation data and investigating dispersal and climate drivers.
+- **Plant–herbivore–microbiome interactions** (April 2024–Present) — Mathematical modelling of plant and insect herbivore responses to microbiomes.
+- **Vaccine hesitancy and behavioural epidemiology** (October 2023–Present) — Modelling heterogeneous attitudes towards vaccination across demographic and political groups.
 
-1. **C. Morison, M. Fic, T. Marcou, et al., and W. Ali (2025).**  
-   Public goods games in disease evolution and spread.  
-   *Dynamic Games and Applications*, pp. 1–17.  
-   [DOI](https://doi.org/10.1007/s13235-025-00619-5)
+[View all research projects](research.html)
 
-2. **W. Ali, C. E. Overton, R. R. Wilkinson, and K. J. Sharkey (2024).**  
-   Deterministic epidemic models overestimate the basic reproduction number of observed outbreaks.  
-   *Infectious Disease Modelling*, 9(3), 680–688.  
-   [DOI](https://doi.org/10.1016/j.idm.2024.02.007)
+## Research Interests
 
-3. **K. Pattni, W. Ali, M. Broom, and K. J. Sharkey (2023).**  
-   Eco-evolutionary dynamics in finite network-structured populations with migration.  
-   *Journal of Theoretical Biology*, 572, 111587.  
-   [DOI](https://doi.org/10.1016/j.jtbi.2023.111587)
+- Mathematical epidemiology, parasite transmission and drug resistance
+- Ecology, population dynamics and conservation modelling
+- Evolutionary dynamics, game theory and structured populations
+- Stochastic processes, differential equations and dynamical systems
+- Bayesian inference, statistical modelling and parameter estimation
+- Scientific computing and data-driven modelling
 
-### Preprint
+---
 
-**W. Ali, J. Mohamadichamgavi, J. Ramirez, J. Aguilar, A. Fernández Anta, and K. J. Sharkey (2025).**  
-A mathematical model of vaccine hesitancy: Analysing the impact of political trends and interaction across age and education groups in the USA.  
-[arXiv](https://arxiv.org/abs/2509.07712)
+## Selected Publications
 
-[View the full list of publications](publications.html)
+- Morison, C., Fic, M., Marcou, T., et al. (including **W. Ali**) (2025). Public goods games in disease evolution and spread. *Dynamic Games and Applications*, 15(5), 1733–1749. [DOI](https://doi.org/10.1007/s13235-025-00619-5)
+- **W. Ali**, C. E. Overton, R. R. Wilkinson, and K. J. Sharkey (2024). Deterministic epidemic models overestimate the basic reproduction number of observed outbreaks. *Infectious Disease Modelling*, 9(3), 680–688. [DOI](https://doi.org/10.1016/j.idm.2024.02.007)
+- K. Pattni, **W. Ali**, M. Broom, and K. J. Sharkey (2023). Eco-evolutionary dynamics in finite network-structured populations with migration. *Journal of Theoretical Biology*, 572, 111587. [DOI](https://doi.org/10.1016/j.jtbi.2023.111587)
+
+**Preprint:** **W. Ali** et al. (2025). A mathematical model of vaccine hesitancy: Analysing the impact of political trends and the interaction across age and education groups in the USA. [arXiv](https://arxiv.org/abs/2509.07712)
+
+[View all publications, preprints and manuscripts](publications.html)
 
 ---
 
 ## Research Software & Code
-
-I use GitHub to organise research software, reproducible analyses, methodological implementations, and code associated with scientific projects.
-
-Selected repositories include:
 
 - [**gillespie-algorithm**](https://github.com/wajidali30/gillespie-algorithm)  
   Python and MATLAB implementations of the Gillespie stochastic simulation algorithm, including birth-death and SIR processes.
@@ -74,89 +61,28 @@ Selected repositories include:
 - [**bayesian-data-analysis**](https://github.com/wajidali30/bayesian-data-analysis)  
   Examples illustrating Bayesian computation, MCMC, Hamiltonian Monte Carlo, and Stan.
 
-Additional research and reproducibility repositories will be added as projects and associated publications become publicly available.
-
 [View my GitHub profile](https://github.com/wajidali30)
 
----
-
-## Selected Talks
-
-- **2025** — *Unified inference about dispersal and climate drivers: A spatial population dynamics model coupled with Bayesian fitting.* BES Annual Meeting, Edinburgh, UK.
-- **2025** — *A Mathematical Model of Vaccine Hesitancy.* Department of Ecology, Evolution and Behaviour, University of Liverpool, UK.
-- **2024** — *Modelling Attitude Towards Vaccination.* EvoGamesPlus Winter School, Szeged, Hungary.
-- **2023** — *Deterministic Epidemic Models Overestimate the Basic Reproduction Number of Observed Outbreaks.* Epidemics 9, Bologna, Italy.
-- **2023** — *A Modelling Framework of Eco-Evolutionary Dynamics in Finite Network-Structured Populations with Migration.* MPDEE Conference, Marseille, France.
-- **2022** — *Models of Evolution in Network-Structured Populations.* EvoGamesPlus Winter School, Plön, Germany.
-
-[View the full list of talks](talks.html)
 
 ---
 
 ## Academic Background
 
-I am currently a **Postdoctoral Research Associate at the University of Liverpool**.
+I hold a PhD in Applied Mathematics from the University of Liverpool (2025). My doctoral research focused on the mathematical modelling of epidemics, evolution and social interaction. My subsequent postdoctoral appointments span mathematics, ecology and infection biology.
 
-My academic background includes:
-
-- **PhD in Applied Mathematics**, University of Liverpool
-- **Master 2 in Mathematics & Modelling**, Aix-Marseille University
-- **Master's in Mathematics**, University of Peshawar
-- **Bachelor's in Mathematics**, University of Peshawar
-
-My PhD research focused on the **mathematical modelling of epidemics, evolution, and social interaction**.
-
-[View employment history and education](employment_education.html)
-
----
+[Employment and education](employment_education.html) · [Research and theses](research.html) · [Talks and presentations](talks.html) · [Grants and awards](awards_certificates.html)
 
 ## Leadership & Outreach
 
-Alongside my research, I am the **Founder & Executive Director of The Maths Volunteers Foundation**, which I established in 2020 to support free and accessible mathematics education.
+I am the Founder and Executive Director of [The Maths Volunteers Foundation](https://www.mathsvolunteers.com/), a volunteer-led initiative established in 2020 to support accessible mathematics education. My activities also include research supervision, academic service, mentoring and collaborative research.
 
-My academic leadership and service have also included:
-
-- Leadership of collaborative research activities within the MSCA EvoGamesPlus network
-- Representation of postgraduate researchers at the University of Liverpool
-- Organisation of mathematics training and workshop activities
-- Research supervision and mentoring
-- Support for students applying for postgraduate scholarships
-
-[Visit The Maths Volunteers Foundation](https://www.mathsvolunteers.com/)
-
----
-
-## Other Activities
-
-Further information on my:
-
-- research supervision
-- programming and quantitative skills
-- side projects
-- professional training
-- blogs and outreach
-- awards and certifications
-
-is available through the pages below.
-
-[Skills, projects, training and supervision](misc.html)  
-[Awards and certifications](awards_certificates.html)
+[Academic activities](misc.html)
 
 ---
 
 ## Contact
 
 **University:** University of Liverpool, UK  
-**Email:** wajidaliuop22 [at] gmail.com
+**Email:** [wajidaliuop22 [at] gmail.com](mailto:wajidaliuop22@gmail.com)
 
-I am happy to hear from researchers interested in collaboration and from prospective Master's or PhD applicants seeking advice on postgraduate study and scholarships.
-
----
-
-## Profiles
-
-[ORCID](https://orcid.org/0000-0001-5533-1315) ·
-[University Profile](https://www.liverpool.ac.uk/people/wajid-ali) ·
-[GitHub](https://github.com/wajidali30) ·
-[LinkedIn](https://www.linkedin.com/in/wajidk1/) ·
-[Email](mailto:wajidaliuop22@gmail.com)
+I welcome enquiries about research collaborations and am happy to offer advice on postgraduate study and scholarships.

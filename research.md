@@ -1,6 +1,6 @@
 ---
 layout: academic
-title: Research Projects
+title: Research
 permalink: /research.html
 ---
 
@@ -20,15 +20,25 @@ Mathematical modelling of gastrointestinal nematode population dynamics, treatme
 
 *May 2025–Present*
 
+Developing a Bayesian framework for fitting spatial population dynamics models to conservation data, with a focus on joint inference of dispersal and climate drivers.
+
+**Research output:** Manuscript in preparation.
+
 ### Modelling plants and insect herbivores’ response to microbiomes
 
 *April 2024–Present*
+
+Using nonlinear Leslie population models to quantify how plants and insect herbivores respond to microbiomes.
+
+**Research output:** Manuscript in preparation.
 
 ### Modelling data to uncover drivers behind mixed responses to vaccination
 
 *October 2023–Present*
 
-[Preprint](https://arxiv.org/abs/2509.07712)
+Developing mathematical models of changes in vaccination attitudes through social interaction, using US survey data to investigate the roles of political affiliation, age and education.
+
+**Research output:** [Preprint](https://arxiv.org/abs/2509.07712)
 
 ---
 
@@ -53,7 +63,7 @@ Mathematical modelling of gastrointestinal nematode population dynamics, treatme
 
 **Research focus:** Mathematical modelling of epidemic dynamics, eco-evolutionary processes in structured populations and social interactions.
 
-[University of Liverpool thesis listing (2025)](https://livrepository.liverpool.ac.uk/view/doctype/thesis/2025.html)
+[University of Liverpool thesis catalogue (2025)](https://livrepository.liverpool.ac.uk/view/doctype/thesis/2025.html)
 
 ### Master 2 Internship
 
@@ -61,7 +71,7 @@ Mathematical modelling of gastrointestinal nematode population dynamics, treatme
 
 **Title:** Game Theoretic Mathematical Modelling Approach for the Study of Honest Signalling
 
-**Description:** This document focused on the evolution of honest signalling from prey to predator. The first two levels of quality and signalling strength were considered to study the evolution of honest signalling, elucidating the role of the handicapped principle. Then, continuous type signalling and quality were considered, and adaptive dynamics were studied.
+**Description:** This document focused on the evolution of honest signalling from prey to predator. The first two levels of quality and signalling strength were considered to study the evolution of honest signalling, elucidating the role of the handicap principle. The study also considered continuous signalling and quality using adaptive dynamics.
 
 ---
 
@@ -71,7 +81,7 @@ Mathematical modelling of gastrointestinal nematode population dynamics, treatme
 
 **Title:** Stability and Bifurcation Analysis of Modified Lotka-Volterra Models
 
-**Description:** In my master's thesis, I explored Lotka-Volterra type models for competition and predator-prey dynamics. I examined the impact of small immigrations and migration on these interactions. Stability (asymptotic and Ulam's type) and bifurcation analysis were performed for these models.
+**Description:** In my master's thesis, I explored Lotka-Volterra type models for competition and predator-prey dynamics. I examined the impact of small immigration and migration flows on these interactions. Stability (asymptotic and Ulam's type) and bifurcation analysis were performed for these models.
 
 ---
 
@@ -82,5 +92,3 @@ Mathematical modelling of gastrointestinal nematode population dynamics, treatme
 **Title:** Ulam’s type stability of higher order impulsive and delay differential equations
 
 **Description:** In this thesis, I worked on the qualitative theory of differential equations with a focus on stability analysis. Particularly, I proved several theorems concerning the existence, uniqueness, and Hyers-Ulam stability of higher-order impulsive and delay differential equations. I mainly used Banach's contraction principle and integral inequalities of Gronwall type to prove these results.
-
-[⬅️ Back to Home](index.html)

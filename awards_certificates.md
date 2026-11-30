@@ -1,10 +1,10 @@
 ---
 layout: academic
-title: Awards and Certificates
+title: Grants, Honours & Awards
 permalink: /awards_certificates.html
 ---
 
-# 🏅 Awards and Certificates
+# Grants, Honours & Awards
 
 ## Research Grants
 
@@ -12,7 +12,7 @@ permalink: /awards_certificates.html
 
 ---
 
-## 🏆 Awards
+## Honours & Awards
 
 - **Marie–Curie PhD Fellowship in Applied Mathematics** – University of Liverpool, UK (2021)
 - **Master 2 Scholarship** – Archimedes Institute, Aix-Marseille University, France (2020–2021)
@@ -23,67 +23,63 @@ permalink: /awards_certificates.html
 
 ---
 
-## 📜 Training Certificates & Participation
+## Training Certificates & Participation
 
-### 🔹 Academic Conferences & Schools
+### Academic Conferences & Schools
 
 - **Advanced spatial prioritisation training with Marxan, R and CLUZ**, SNaP Forum 2025, University of Kent, UK  
-  *(May 02, 2025)*
+  *(2 May 2025)*
 - **Introduction to systematic conservation planning and spatial prioritisation**, SNaP Forum 2025, University of Kent, UK  
-  *(May 01, 2025)*
+  *(1 May 2025)*
 - **The Spatial Nature Planning Forum 2025 – Systematic Conservation Planning**, University of Kent, UK  
-  *(April 29, 2025)*
+  *(29 April 2025)*
 
 - **EvoGamesPlus Winter School**, University of Szeged, Hungary  
-  *(January 22 – 26, 2024)*
+  *(22–26 January 2024)*
 
 - **Epidemics 9: International Conference on Infectious Disease Dynamics**, Bologna, Italy  
-  *(November 28 – December 2, 2023)*
+  *(28 November–2 December 2023)*
 
 - **EvoGamesPlus Summer School**, University of Turin, Italy  
-  *(June 4 – 10, 2023)*
+  *(4–10 June 2023)*
 
 - **MPDEE 2023 – Conference on Mathematical Population Dynamics, Ecology and Evolution**, CIRM, Marseille, France  
-  *(April 24 – 29, 2023)*
+  *(24–29 April 2023)*
 
 - **EvoGamesPlus Winter School**, Max Planck Institute for Evolutionary Biology, Plön, Germany  
-  *(November 21 – 26, 2022)*
+  *(21–26 November 2022)*
 
 - **Mathematical Models in Ecology and Evolution**, University of Reading, UK  
-  *(July 18 – 20, 2022)*
+  *(18–20 July 2022)*
 
 - **EvoGamesPlus Winter School (Online)**  
   *(November 2021)*
 
 ---
 
-### 🔹 Workshops & Seminars
+### Workshops & Seminars
 
 - **Information, Black Holes and Quantum Theory**, National Centre of Mathematics & Abdus Salam School of Mathematical Sciences, GCU, Lahore  
-  *(March 26 – 30, 2018)*
+  *(26–30 March 2018)*
 
 - **Workshop Series on Qualitative Theory of Dynamical Systems (2nd)**, University of Peshawar  
-  *(February 17, 2018)*
+  *(17 February 2018)*
 
 - **First Winter Workshop on Advanced Topics in Mathematics: Commutative Algebra and Banach Space Theory**, Abdus Salam School of Mathematical Sciences, GCU, Lahore  
-  *(December 26 – 29, 2017)*
+  *(26–29 December 2017)*
 
 - **Five Days Workshop on Analysis, Algebra, and Geometry**, Abdus Salam School of Mathematical Sciences, GCU, Lahore  
-  *(August 15 – 19, 2017)*
+  *(15–19 August 2017)*
 
 - **Workshop Series on Qualitative Theory of Dynamical Systems (1st)**, University of Peshawar  
-  *(May 5, 2017)*
+  *(5 May 2017)*
 
 ---
 
-### 🔹 Seminars & Public Engagement
+### Seminars & Public Engagement
 
 - **Youth Seminar on Baluchistan: Towards a Brighter Horizon**, Quetta, Pakistan  
-  *(August 13, 2016)*
+  *(13 August 2016)*
 
 - **International Workshop on Pak–Afghan Conflict Transformation and Resolution**, University of Peshawar  
-  *(May 19, 2015)*
-
----
-
-[⬅️ Back to Home](index.html)
+  *(19 May 2015)*
