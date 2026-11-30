@@ -1,7 +1,7 @@
 ---
 layout: academic
 title: Research Projects
-permalink: /past_research_activities.html
+permalink: /research.html
 ---
 
 # Research Projects
