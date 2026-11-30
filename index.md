@@ -4,7 +4,6 @@ title: Home
 permalink: /
 ---
 
-# Wajid Ali
 
 I am **Dr Wajid Ali**, a Postdoctoral Research Associate in the **Department of Infection Biology and Microbiomes** at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali).
 
