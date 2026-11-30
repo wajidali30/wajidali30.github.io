@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Awards and Certificates
+permalink: /awards_certificates.html
+---
+
 # 🏅 Awards and Certificates
 
 ## 🏆 Awards
@@ -74,4 +80,4 @@
 
 ---
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)

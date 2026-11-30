@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Publications
+permalink: /publications.html
+---
+
 ## 📄 Key Research Outputs
 
 ### 🧪 Journal Articles
@@ -25,4 +31,4 @@
 2. **W. Ali, S. E. Zytynska, and K. J. Sharkey.** Quantifying plants and insect herbivores’ response to microbiomes using nonlinear Leslie model.
 ---
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)

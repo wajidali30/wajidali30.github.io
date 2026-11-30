@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Home
+permalink: /
+---
+
 # Wajid Ali
 
 I am **Dr Wajid Ali**, a Postdoctoral Research Associate in the **Department of Infection Biology and Microbiomes** at the [University of Liverpool, UK](https://www.liverpool.ac.uk/people/wajid-ali).
@@ -50,7 +56,7 @@ I am particularly interested in connecting **mathematical models with empirical 
 A mathematical model of vaccine hesitancy: Analysing the impact of political trends and interaction across age and education groups in the USA.  
 [arXiv](https://arxiv.org/abs/2509.07712)
 
-[View the full list of publications](publications.md)
+[View the full list of publications](publications.html)
 
 ---
 
@@ -84,7 +90,7 @@ Additional research and reproducibility repositories will be added as projects a
 - **2023** — *A Modelling Framework of Eco-Evolutionary Dynamics in Finite Network-Structured Populations with Migration.* MPDEE Conference, Marseille, France.
 - **2022** — *Models of Evolution in Network-Structured Populations.* EvoGamesPlus Winter School, Plön, Germany.
 
-[View the full list of talks](talks.md)
+[View the full list of talks](talks.html)
 
 ---
 
@@ -101,7 +107,7 @@ My academic background includes:
 
 My PhD research focused on the **mathematical modelling of epidemics, evolution, and social interaction**.
 
-[View employment history and education](employment_education.md)
+[View employment history and education](employment_education.html)
 
 ---
 
@@ -134,8 +140,8 @@ Further information on my:
 
 is available through the pages below.
 
-[Skills, projects, training and supervision](misc.md)  
-[Awards and certifications](awards_certificates.md)
+[Skills, projects, training and supervision](misc.html)  
+[Awards and certifications](awards_certificates.html)
 
 ---
 

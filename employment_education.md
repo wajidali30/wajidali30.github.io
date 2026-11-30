@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Employment & Education
+permalink: /employment_education.html
+---
+
 # 📘 Employment and Education
 
 ## 💼 Employment History
@@ -55,4 +61,4 @@
 
 ---
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)

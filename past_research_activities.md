@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Past Research Activities
+permalink: /past_research_activities.html
+---
+
 # Past Research Activities
 
 ## Master 2 Internship
@@ -22,4 +28,4 @@
 
 **Description:** In this thesis, I worked on the qualitative theory of differential equations with a focus on stability analysis. Particularly, I proved several theorems concerning the existence, uniqueness, and Hyers-Ulam stability of higher-order impulsive and delay differential equations. I mainly used Banach's contraction principle and integral inequalities of Gronwall type to prove these results.
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)

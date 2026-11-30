@@ -1,0 +1,20 @@
+title: Wajid Ali
+description: Academic website of Wajid Ali
+markdown: kramdown
+navigation:
+- title: Home
+  url: /
+- title: Research
+  url: /past_research_activities.html
+- title: Publications
+  url: /publications.html
+- title: Talks
+  url: /talks.html
+- title: Employment & Education
+  url: /employment_education.html
+- title: Awards
+  url: /awards_certificates.html
+- title: Miscellaneous
+  url: /misc.html
+- title: Contact
+  url: /#contact

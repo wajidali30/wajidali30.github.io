@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Talks
+permalink: /talks.html
+---
+
 # 🗣️ Talks
 
 1. **[December 16, 2025]** Unified inference about dispersal and climate drivers: A spatial population dynamics model coupled with Bayesian fitting. BES Annual Meeting 2025, Edinburgh, UK. 
@@ -34,4 +40,4 @@
 
 ---
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)

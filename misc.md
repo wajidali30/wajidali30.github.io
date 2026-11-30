@@ -1,3 +1,9 @@
+---
+layout: academic
+title: Miscellaneous Information
+permalink: /misc.html
+---
+
 # 📌 Miscellaneous Information
 
 This page summarizes additional professional activities, skills, and contributions that complement my research and academic work.
@@ -74,6 +80,6 @@ This page summarizes additional professional activities, skills, and contributio
 
 ---
 
-If you have any questions about these contributions or want to collaborate on a project, feel free to [contact me](index.md#contact).
+If you have any questions about these contributions or want to collaborate on a project, feel free to [contact me](index.html#contact).
 
-[⬅️ Back to Home](index.md)
+[⬅️ Back to Home](index.html)
