@@ -39,7 +39,7 @@ This page summarizes additional professional activities, skills, and contributio
 ## 🧠 Skills
 
 ### 🗣️ Languages
-- Fluent in English, Urdu, and Pashto (reading, writing, and speaking)
+- Strong reading, writing and speaking competencies in English, Urdu and Pashto
 
 ### 💻 Programming & Tools
 - **Languages:** MATLAB, Python, R, LaTeX
@@ -50,7 +50,10 @@ This page summarizes additional professional activities, skills, and contributio
 - Mathematical modelling (deterministic & stochastic)
 - Eco-evolutionary and epidemiological modelling
 - Computational simulations and data-driven model development
-- Statistical inference and mechanistic modelling
+- Bayesian inference, statistical modelling and parameter estimation
+- Spatial population modelling, network and graph-based modelling
+- Mechanistic modelling and scientific computing
+- Scientific writing, interdisciplinary collaboration and project coordination
 
 ---
 
@@ -68,12 +71,33 @@ This page summarizes additional professional activities, skills, and contributio
 
 ---
 
+## Leadership and Academic Service
+
+- Founding and Executive Director, The Maths Volunteers Foundation (2020–Present).
+- Project management for the collaborative review *Public Goods Games in Disease Evolution and Spread*, MSCA-EvoGamesPlus consortium (2023–2024).
+- Early Stage Researcher representative, MSCA-EvoGamesPlus consortium (2023–2024).
+- Postgraduate research student representative, Staff–Student Liaison Committee, University of Liverpool (2022–2023).
+- Lead organiser, Maths Volunteers in-person training, Peshawar, Pakistan (2024).
+- Co-organiser, Workshop Series on Qualitative Theory of Dynamical Systems, University of Peshawar (2017 and 2018).
+
+## Outreach
+
+Selected activities through The Maths Volunteers Foundation include:
+
+- Mathematics revision for machine learning and data science, and the Maths Volunteers annual test (2024).
+- Evolutionary graph theory and mock tests for mathematics lectureship positions (2023).
+- Epidemic simulation in MATLAB, fundamentals of mathematical modelling and qualitative analysis of ODEs (2022).
+- Free discussion sessions for undergraduate and master's students and engineering entry-test coaching in Peshawar (2017–2020).
+- Free summer tuition for schoolchildren (2013).
+
+---
+
 ## 🧾 Professional Trainings
 
 -  **Foundations of Learning and Teaching in Higher Education.** University of Liverpool, UK (2025).
 -  **Diversity & Equality Training** – University of Liverpool (2023)
-- **Data Protection & Information Security: Foundation 2022** – University of Liverpool (2022)
-- **Bribery Act 2010 Compliance Training** – University of Liverpool (2022)
+- **Data Protection & Information Security: Foundation 2022** – University of Liverpool (2023)
+- **Bribery Act 2010 Compliance Training** – University of Liverpool (2023)
 - **Managing Safety** – University of Liverpool (2021)
 - **Keeping Healthy, Safe and Well** – University of Liverpool (2021)
 - **GDPR & Information Security Essentials** – University of Liverpool (2021)

@@ -6,6 +6,12 @@ permalink: /awards_certificates.html
 
 # 🏅 Awards and Certificates
 
+## Research Grants
+
+- **London Mathematical Society — Scheme 5: International Short Visits**, Collaborations with Developing Countries (2026). Awarded amount: £1,800.
+
+---
+
 ## 🏆 Awards
 
 - **Marie–Curie PhD Fellowship in Applied Mathematics** – University of Liverpool, UK (2021)

@@ -6,8 +6,8 @@ permalink: /talks.html
 
 # 🗣️ Talks
 
-1. **[December 16, 2025]** Unified inference about dispersal and climate drivers: A spatial population dynamics model coupled with Bayesian fitting. BES Annual Meeting 2025, Edinburgh, UK. 
-2.  **[March 12, 2025]** A Mathematical Model of Vaccine Hesitancy, Department of Ecology, Evolution and Behaviour, University of Liverpool, UK (Virtual).
+1. **[December 2025]** Unified inference about dispersal and climate drivers: A spatial population dynamics model coupled with Bayesian fitting. BES Annual Meeting 2025, Edinburgh, UK.
+2. **[March 12, 2025]** A Mathematical Model of Vaccine Hesitancy, Department of Ecology, Evolution and Behaviour, University of Liverpool, UK (Virtual).
 3. **[November 4, 2024]** A Mathematical Model of Vaccine Hesitancy Unveils Diverse Responses to COVID-19 Vaccination, Department of Mathematics, University of Manchester, UK (Virtual).
 
 4. **[July 15, 2024]** Modelling Attitude Towards Vaccination, PhD Symposium, Department of Mathematical Sciences, University of Liverpool, UK.

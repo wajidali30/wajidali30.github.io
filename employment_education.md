@@ -9,7 +9,8 @@ permalink: /employment_education.html
 ## 💼 Employment History
 
 - **Postdoctoral Research Associate** – Department of Infection Biology and Microbiomes, University of Liverpool, UK  
-  *(2026 – present)*
+  *(2026 – Present)*
+
 - **Postdoctoral Research Associate** – Department of Evolution, Ecology and Behaviour, University of Liverpool, UK  
   *(2025 – 2026)*
 
@@ -36,8 +37,14 @@ permalink: /employment_education.html
 ## 🎓 Education Record
 
 - **PhD in Applied Mathematics** – University of Liverpool, UK  
-  *(2021 – 2024)*  
-  *Thesis: Mathematical modelling of epidemics, evolution, and social interaction.*
+  *(2021 – 2025)*  
+  *Thesis: Mathematical modelling of epidemics, evolution and social interaction.*
+
+- **Master 2 in Mathematics & Modelling** – Aix-Marseille University, France  
+  *(2020 – 2021)*
+
+- **Coursework (1 year)** – International Mathematics Master Program, COMSATS University Lahore & ICTP Trieste  
+  *(2019 – 2020)*
 
 - **Master's in Mathematics** – University of Peshawar, Pakistan  
   *(2017 – 2019)*  
@@ -47,17 +54,19 @@ permalink: /employment_education.html
   *(2013 – 2017)*  
   *Thesis: Ulam’s type stability of higher-order impulsive and delay differential equations.*
 
-- **Master 2 in Mathematics & Modelling** – Aix-Marseille University, France  
-  *(2020 – 2021)*
-
-- **Coursework (1 year)** – International Mathematics Master Program, COMSATS University Lahore & ICTP Trieste  
-  *(2019 – 2020)*
-
 - **Higher Secondary School Certificate (HSSC)** – Board of Intermediate and Secondary Education, Peshawar, Pakistan  
   *(2010 – 2013)*
 
 - **Secondary School Certificate (SSC)** – Board of Intermediate and Secondary Education, Peshawar, Pakistan  
   *(2009 – 2010)*
+
+---
+
+## Research Stays
+
+- **2023 — IMDEA Networks Institute**, Madrid, Spain. Host: Prof. Antonio Fernández Anta.
+- **2023 — University of Turin**, Turin, Italy. Host: Prof. Maria Luisa Sapino.
+- **2022 — City, University of London**, London, UK. Host: Prof. Mark Broom.
 
 ---
 
